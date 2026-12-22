@@ -197,7 +197,7 @@ std::vector<EepromField> Widget::eepromFieldTable() {
   f.push_back(makeSliderField(24, "pwmFrequency", 8, 144, ui->pwmFreqSlider));
   f.push_back(makeSliderField(25, "startupPower", 50, 150, ui->startupPowerSlider));
   f.push_back(makeSliderField(26, "motorKV", 0, 255, ui->motorKVSlider));
-  f.push_back(makeSliderField(27, "motorPoles", 2, 36, ui->motorPolesSlider));
+  f.push_back(, "motorPoles", 2, 50, ui->motorPolesSlider));
   f.push_back(makeExclusiveCheckboxField(28, "brakeOnStopMode", ui->brakecheckbox, ui->activeBrakeCheckbox));
   f.push_back(makeCheckboxField(29, "antiStallProtection", ui->antiStallBox));
 
