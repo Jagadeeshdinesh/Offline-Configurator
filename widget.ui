@@ -1138,7 +1138,7 @@
                <enum>QLCDNumber::SegmentStyle::Flat</enum>
               </property>
               <property name="intValue" stdset="0">
-               <number>10</number>
+               <number>1</number>
               </property>
              </widget>
              <widget class="QComboBox" name="signalComboBox">
